@@ -1,0 +1,49 @@
+/* Estil senzill: fons fosc i detalls daurats */
+
+body {
+  font-family: Georgia, serif;
+  background-color: #1a1410;
+  color: #e8dcc0;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1, h2, a {
+  color: #f0b323;
+}
+
+header {
+  text-align: center;
+  border-bottom: 3px solid #f0b323;
+}
+
+nav a {
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #7a5c1e;
+  padding: 8px;
+}
+
+fieldset {
+  border: 1px solid #f0b323;
+}
+
+footer {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 13px;
+  color: #9a8a6a;
+}

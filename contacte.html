@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <title>Gremi - World of Warcraft</title>
+  <link rel="stylesheet" href="estil.css">
+</head>
+<body>
+
+  <header>
+    <h1>Uneix-te al gremi</h1>
+    <nav>
+      <a href="index.html">Inici</a>
+      <a href="llocs.html">Faccions</a>
+      <a href="dades.html">Classes</a>
+      <a href="contacte.html">Gremi</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contacte</h2>
+    <ul>
+      <li>Correu: <a href="mailto:a24samcermar@inspedralbes.cat">a24samcermar@inspedralbes.cat</a></li>
+      <li>Telèfon: <a href="tel:+6643789">+6643789</a></li>
+    </ul>
+
+    <h2>Formulari</h2>
+    <form action="gracies.html" method="get">
+      <fieldset>
+        <legend>Inscripció (* obligatori)</legend>
+
+        <p>
+          <label for="nom">Nom *</label>
+          <input type="text" id="nom" name="nom" required minlength="2">
+        </p>
+
+        <p>
+          <label for="correu">Correu *</label>
+          <input type="email" id="correu" name="correu" required>
+        </p>
+
+        <p>
+          <label for="faccio">Facció *</label>
+          <select id="faccio" name="faccio" required>
+            <option value="">-- Tria --</option>
+            <option value="aliansa">Aliança</option>
+            <option value="horda">Horda</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="missatge">Missatge *</label><br>
+          <textarea id="missatge" name="missatge" rows="4" cols="35" required maxlength="200"></textarea>
+        </p>
+
+        <button type="submit">Enviar</button>
+      </fieldset>
+    </form>
+
+    <h2>Enllaços</h2>
+    <ul>
+      <li><a href="https://worldofwarcraft.blizzard.com/" target="_blank" rel="noopener noreferrer">Web oficial de WoW</a></li>
+      <li><a href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">Validador HTML</a></li>
+      <li><a href="llocs.html#horda">Anar a la Horda</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Web de fans. World of Warcraft és una marca de Blizzard Entertainment.</p>
+  </footer>
+
+</body>
+</html>
